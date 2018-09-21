@@ -34,12 +34,13 @@ Android 4.1 ( API Level 16 ) 以降
 
 - [Google-Mobile-Ads-SDK 導入 参考](https://developers.google.com/admob/android/quick-start)
 
-### STEP3: AMoAdMoPubAdapterの導入
-- app/src/source/java/以下に、com.mopub.mobileadsのpackageを作成し、
+### STEP3: AMoAdAdMobAdapterの導入
+
+- app/src/source/java/以下に、com.google.ads.mediationのpackageを作成し、
 Modules フォルダ以下のファイルをすべてドラッグ＆ドロップします。
 
-### STEP4: MoPub管理画面での各種設定
-- [MoPub管理画面ガイド]( MoPub-管理画面ガイド )
+### STEP4: AdMob管理画面での各種設定
+- [AdMob管理画面ガイド]( AdMob-管理画面ガイド )
 
 ## 実装ガイド
 
