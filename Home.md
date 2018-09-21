@@ -58,48 +58,11 @@ Modules フォルダ以下のファイルをすべてドラッグ＆ドロップ
 
 | 広告種類        | Classファイル名 |
 | ------------- |:-------------:|
-| インライン広告      | AMoAdMoPubAdapterBanner.kt |
-| インターステイシャル広告 | AMoAdMoPubAdapterInterstitial.kt |
-| インフィード AfiO広告 | AMoAdMoPubAdapterInfeedAfio.kt |
-| インタースティシャル AfiO広告 | AMoAdMoPubAdapterInterstitialAfio.kt |
-
-#### インターステイシャル広告の利用について
-- インターステイシャルActivityに下記プロパティを追加してください。
-- サンプルkt 
-```
-companion object {
-    var sid: String? = null
-}
-```
-- AMoAdMoPubAdapterInterstitial.kt内の下記のコードを、任意のインターステイシャルActivity名.sidへ変更してください。
-- AMoAdMoPubAdapterInterstitial.kt(line:53)
-```
-_interstitialData?.sid.let {
-　　　　InterstitialActivity.sid = it
-}
-```
-- アプリの画面向きを固定せず、rotate可能な実装の場合、AndroidManifest.xml内のインターステイシャル広告用のactivityに対して、configChangesを追加してください。
-- サンプルXML
-```
-<activity android:name=".InterstitialActivity"
-            android:configChanges="orientation|keyboardHidden|screenSize" />
-```
-
-- また、該当するインターステイシャル広告用のActivityに、override onConfigurationChangedを実装してください。
-- サンプルkt
-```
-override fun onConfigurationChanged(newConfig: Configuration) {
-    super.onConfigurationChanged(newConfig)
-    InterstitialAd.onConfigurationChanged(newConfig)
-}
-```
-
-#### インフィードAfiO広告の利用について
-- 自動更新に対応していないため、インフィードAfiO広告用のActivity内のMoPubViewインスタンスに対し、下記プロパティを割り当ててください。
-- サンプルkt
-```
-moPubView?.autorefreshEnabled = false
-```
+| インライン広告      | AMoAdAdMobAdapterBanner.kt |
+| インターステイシャル広告 | AMoAdAdMobAdapterInterstitial.kt |
+| インフィード AfiO広告 | AMoAdAdMobAdapterInfeedAfio.kt |
+| インタースティシャル AfiO広告 | AMoAdAdMobAdapterInterstitialAfio.kt |
 
 ## その他、関連ドキュメント
-- [MoPub Android SDK](https://developers.mopub.com/docs/android/)
+- [AdMob　メディエーションに関して](https://support.google.com/admob/answer/3063564?hl=ja&ref_topic=7383089)
+- [Google Mobile Ads SDK for Android](https://developers.google.com/admob/android/quick-start)
