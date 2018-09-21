@@ -44,11 +44,14 @@ Modules フォルダ以下のファイルをすべてドラッグ＆ドロップ
 
 ## 実装ガイド
 
-- 実装については、AMoAdMoPubDemoを参考にしてください。
+- 実装については、amoad-android-admob-mediation内の、AMoAdAdMobDemoを参考にしてください。
 
-- 各Adapterファイルは、ご要望に応じて編集可能です。AMoAd広告に対するPropertyの割り当てなど、自由にカスタマイズして使用する事が可能となっております。
+- Modulesの各CustomEventClassファイルは、ご要望に応じて編集可能となっております。
+
+- AMoAd広告に対する各Propertyの割り当てなど、自由にカスタマイズして使用する事が可能となっております。
 
 - 詳しくは下記のリンク先の、amoad-android-sdk概要・実装ガイドをご参考にしてください。
+
 - [AMoAd SDK for Android Wiki](https://github.com/amoad/amoad-android-sdk/wiki)
 
 ### Adapterファイル一覧
