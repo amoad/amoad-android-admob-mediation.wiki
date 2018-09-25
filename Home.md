@@ -84,6 +84,17 @@ Modules フォルダ以下のファイルをすべてドラッグ＆ドロップ
 MobileAds.initialize(this, "appId")
 ```
 
+- adUnitIDの指定
+
+adUnitIDには、AdMob管理画面で登録した広告ユニットIDを指定してください。
+
+```
+[kotlin]
+var adUnitID = "管理画面から取得したAdUnitIDを指定してください。"
+var interstitial = InterstitialAd(this)
+interstitial.adUnitId = adUnitID
+```
+
 ## その他、関連ドキュメント
 - [AdMob　メディエーションに関して](https://support.google.com/admob/answer/3063564?hl=ja&ref_topic=7383089)
 - [Google Mobile Ads SDK for Android](https://developers.google.com/admob/android/quick-start)
