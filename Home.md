@@ -63,6 +63,27 @@ Modules フォルダ以下のファイルをすべてドラッグ＆ドロップ
 | インフィード AfiO広告 | AMoAdAdMobAdapterInfeedAfio.kt |
 | インタースティシャル AfiO広告 | AMoAdAdMobAdapterInterstitialAfio.kt |
 
+### 初期設定
+
+- アプリIDの指定
+
+- AndroidManifest.xmlにおいて、AdMob管理画面で登録したアプリIDを指定します。
+
+```
+[xml]
+<!-- Sample AdMob App ID: ca-app-pub-3940256099942544~3347511713 -->
+<meta-data
+    android:name="com.google.android.gms.ads.APPLICATION_ID"
+    android:value="REPLACE_WITH_YOUR_ADMOB_APP_ID"/>
+```
+
+- MainActivity > onCreate等で、AdMob管理画面で登録したアプリIDを指定します。
+
+```
+[kotlin]
+MobileAds.initialize(this, "appId")
+```
+
 ## その他、関連ドキュメント
 - [AdMob　メディエーションに関して](https://support.google.com/admob/answer/3063564?hl=ja&ref_topic=7383089)
 - [Google Mobile Ads SDK for Android](https://developers.google.com/admob/android/quick-start)
