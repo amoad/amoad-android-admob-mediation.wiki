@@ -71,6 +71,7 @@ AndroidManifest.xmlにおいて、AdMob管理画面で登録したアプリIDを
 
 ```
 [xml]
+
 <!-- Sample AdMob App ID: ca-app-pub-3940256099942544~3347511713 -->
 <meta-data
     android:name="com.google.android.gms.ads.APPLICATION_ID"
@@ -81,6 +82,7 @@ MainActivity > onCreate等で、AdMob管理画面で登録したアプリIDを�
 
 ```
 [kotlin]
+
 MobileAds.initialize(this, "appId")
 ```
 
@@ -90,9 +92,47 @@ adUnitIDには、AdMob管理画面で登録した広告ユニットIDを指定�
 
 ```
 [kotlin]
+
 var adUnitID = "管理画面から取得したAdUnitIDを指定してください。"
 var interstitial = InterstitialAd(this)
 interstitial.adUnitId = adUnitID
+```
+
+### バナー広告に関して
+
+#### ローテーションについて
+- AMoAd 管理画面の枠の設定で、「自動更新間隔(秒)」を 0 に設定してください。（AdMob管理画面 > 広告ユニット > 詳細設定 > 自動更新で設定した値でのローテーション間隔となります。）
+
+### インターステイシャル広告に関して
+
+- 画面回転に対応しているアプリの場合、InterstitialActivity > onDestroy() に下記のコードを追加してください。
+
+```
+[kotlin]
+
+override fun onDestroy() {
+    AMoAdAdMobAdapterInterstitial.readSid()?.let {
+        AMoAdAdMobAdapterInterstitial.closeInterstitial(it)
+    }
+    super.onDestroy()
+}
+```
+
+### インフィードAfio広告に関して
+
+- AdView、CustomEventBannerを利用した、バナー広告としての配信となります。
+- AdMob管理画面 > 広告ユニット > 詳細設定 > 自動更新で設定した値でのローテーション間隔となります。（手動update・clearには対応しておりません。）
+- Activityから、xmlファイルのリソースIDを AMoAdAdMobAdapterInfeedAfio Classに渡す仕様となっています。
+
+```
+[例 InfeedAfioActivity, kotlin]
+
+val extras = Bundle()
+// keyにはAMoAdAdMobAdapterInfeedAfio.extrasKeyを指定してください。
+extras.putInt(AMoAdAdMobAdapterInfeedAfio.extrasKey, R.layout.item_afio)
+
+val request = AdRequest.Builder().addCustomEventExtrasBundle(AMoAdAdMobAdapterInfeedAfio::class.java, extras).build()
+infeedAfio.loadAd(request)
 ```
 
 ## その他、関連ドキュメント
