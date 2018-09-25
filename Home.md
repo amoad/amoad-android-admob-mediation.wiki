@@ -67,7 +67,7 @@ Modules フォルダ以下のファイルをすべてドラッグ＆ドロップ
 
 - アプリIDの指定
 
-- AndroidManifest.xmlにおいて、AdMob管理画面で登録したアプリIDを指定します。
+AndroidManifest.xmlにおいて、AdMob管理画面で登録したアプリIDを指定します。
 
 ```
 [xml]
@@ -77,7 +77,7 @@ Modules フォルダ以下のファイルをすべてドラッグ＆ドロップ
     android:value="REPLACE_WITH_YOUR_ADMOB_APP_ID"/>
 ```
 
-- MainActivity > onCreate等で、AdMob管理画面で登録したアプリIDを指定します。
+MainActivity > onCreate等で、AdMob管理画面で登録したアプリIDを指定します。
 
 ```
 [kotlin]
