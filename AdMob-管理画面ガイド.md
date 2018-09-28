@@ -1,6 +1,6 @@
 ## AdMob 管理画面
 
-[AdMob管理画面URL](https://apps.admob.com/)
+[AdMob管理画面リンク](https://apps.admob.com/)
 
 ## STEP1 Appの登録
 
