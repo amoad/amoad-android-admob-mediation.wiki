@@ -28,9 +28,7 @@ Android 4.1 ( API Level 16 ) 以降
 
 ### STEP2: Google-Mobile-Ads-SDKの導入
 
-- 詳しくは下記のリンク先の、Google Mobile Ads SDK for Android > Get Started をご参考にしてください。
-
-- [Google-Mobile-Ads-SDK 導入 参考](https://developers.google.com/admob/android/quick-start)
+- [Google-Mobile-Ads-SDK](https://developers.google.com/admob/android/quick-start) を参考に Google-Mobile-Ads-SDK を導入してください。
 
 ### STEP3: AMoAdAdMobAdapterの導入
 
