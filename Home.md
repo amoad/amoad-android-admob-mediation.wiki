@@ -56,14 +56,14 @@ amoad-android-admob-mediation > Modules フォルダ以下のファイルをす�
 
 - [AMoAd SDK for Android Wiki](https://github.com/amoad/amoad-android-sdk/wiki)
 
-### Adapterファイル一覧
+### CustomEventClass一覧
 
-| 広告種類        | Classファイル名 |
+| 広告種類        | Class名 |
 | ------------- |:-------------:|
-| インライン広告      | AMoAdAdMobAdapterBanner.kt |
-| インターステイシャル広告 | AMoAdAdMobAdapterInterstitial.kt |
-| インフィード AfiO広告 | AMoAdAdMobAdapterInfeedAfio.kt |
-| インタースティシャル AfiO広告 | AMoAdAdMobAdapterInterstitialAfio.kt |
+| インライン広告      | AMoAdAdMobAdapterBanner|
+| インターステイシャル広告 | AMoAdAdMobAdapterInterstitial |
+| インフィード AfiO広告 | AMoAdAdMobAdapterInfeedAfio |
+| インタースティシャル AfiO広告 | AMoAdAdMobAdapterInterstitialAfio |
 
 ### 初期設定
 
