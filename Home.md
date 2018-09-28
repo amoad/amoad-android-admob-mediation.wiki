@@ -53,11 +53,8 @@ amoad-android-admob-mediation > Modules フォルダ以下のファイルをす�
 3. CustomEventClassにおいて AMoAd SDK を利用してAMoAd広告枠が作成される。  
 上記のような流れになっております。  
 
-- 詳しくは、下記リンク先の、Google Mobile Ads SDK チュートリアル、amoad-android-sdk概要・実装ガイドをご参考にしてください。
-
-- [Google Mobile Ads SDK for Android](https://developers.google.com/admob/android/quick-start)
-
-- [AMoAd SDK for Android Wiki](https://github.com/amoad/amoad-android-sdk/wiki)
+- 詳しくは [Google Mobile Ads SDK for Android](https://developers.google.com/admob/android/custom-events) ・
+ [AMoAd SDK for Android Wiki](https://github.com/amoad/amoad-android-sdk/wiki) を参考にしてください。
 
 - 実装に関しましては、amoad-android-admob-mediation内の、AMoAdMoPubDemoを参考に実装してください。
 
