@@ -32,11 +32,12 @@ Android 4.1 ( API Level 16 ) 以降
 
 ### STEP3: AMoAdAdMobAdapterの導入
 
-- app/src/source/java/以下に、com.google.ads.mediationのpackageを作成し、
-Modules フォルダ以下のファイルをすべてドラッグ＆ドロップします。
+- app/src/source/java/以下に、com.google.ads.mediationのpackageを作成し  
+amoad-android-admob-mediation > Modules フォルダ以下のファイルをすべて導入してください。
 
 ### STEP4: AdMob管理画面での各種設定
-- [AdMob管理画面ガイド]( AdMob-管理画面ガイド )
+
+- 詳しくは [AdMob管理画面ガイド]( AdMob-管理画面ガイド ) を参考にしてください。
 
 ## 実装ガイド
 
