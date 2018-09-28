@@ -26,9 +26,9 @@ Android 4.1 ( API Level 16 ) 以降
 
 - [AMoAd SDK導入ガイド](https://github.com/amoad/amoad-android-sdk/wiki/SDK-%E5%B0%8E%E5%85%A5%E3%82%AC%E3%82%A4%E3%83%89) を参考に amoad-android-sdk を導入してください。
 
-### STEP2: Google-Mobile-Ads-SDKの導入
+### STEP2: Google Mobile Ads SDKの導入
 
-- [Google Mobile Ads SDK チュートリアル > Get Started](https://developers.google.com/admob/android/quick-start) を参考に Google Mobile Ads SDK を導入してください。
+- [Google Mobile Ads SDK > Get Started](https://developers.google.com/admob/android/quick-start) を参考に Google Mobile Ads SDK を導入してください。
 
 ### STEP3: AMoAdAdMobAdapterの導入
 
@@ -72,7 +72,8 @@ amoad-android-admob-mediation > Modules フォルダ以下のファイルをす�
 
 ### 初期設定
 
-- 初期設定については [Google Mobile Ads SDK for Android](https://developers.google.com/admob/android/quick-start) Get Started を参考に実装してください。  
+- 初期設定については [Google Mobile Ads SDK for Android](https://developers.google.com/admob/android/quick-start) > 
+ Get Started を参考に実装してください。  
 
 - アプリIDの指定
 
