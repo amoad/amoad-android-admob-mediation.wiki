@@ -108,15 +108,16 @@ val request = AdRequest.Builder()
 .build()
 ```
 
-### バナー広告に関して
+### バナー広告について
 
 - [Google Mobile Ads SDK for Android > Banner Ads](https://developers.google.com/admob/android/banner) を参考に実装してください。  
 
-#### ローテーションについて
 - AMoAd 管理画面の枠の設定で、「自動更新間隔(秒)」を 0 に設定してください。  
 （AdMob管理画面 > 広告ユニット > 詳細設定 > 自動更新で設定した値でのローテーション間隔となります。）
 
 ### インターステイシャル広告に関して
+
+- [Google Mobile Ads SDK for Android > Interstitial Ads](https://developers.google.com/admob/android/interstitial) を参考に実装してください。  
 
 - 画面回転に対応しているアプリの場合、InterstitialActivity > onDestroy() に下記のコードを追加してください。
 
@@ -133,17 +134,20 @@ override fun onDestroy() {
 
 ### インフィードAfio広告に関して
 
+- [Google Mobile Ads SDK for Android > Banner Ads](https://developers.google.com/admob/android/banner) を参考に実装してください。  
+
 - AdView、CustomEventBannerを利用した、バナー広告としての配信となります。
-- AdMob管理画面 > 広告ユニット > 詳細設定 > 自動更新で設定した値でのローテーション間隔となります。（手動update・clearには対応しておりません。）
-- Activityから、xmlファイルのリソースIDを AMoAdAdMobAdapterInfeedAfio Classに渡す仕様となっています。
+- AdMob管理画面 > 広告ユニット > 詳細設定 > 自動更新で設定した値でのローテーション間隔となります。
+- Activityから、xmlファイルのリソースIDを AMoAdAdMobAdapterInfeedAfio Class に渡す仕様となっています。  
 
 ```
-[例 InfeedAfioActivity, kotlin]
+[例: kotlin]
 
 val extras = Bundle()
+
 // keyにはAMoAdAdMobAdapterInfeedAfio.extrasKeyを指定してください。
 extras.putInt(AMoAdAdMobAdapterInfeedAfio.extrasKey, R.layout.item_afio)
 
+// request時 addCustomEventExtrasBundleに作成したBundleを引数で渡す
 val request = AdRequest.Builder().addCustomEventExtrasBundle(AMoAdAdMobAdapterInfeedAfio::class.java, extras).build()
-infeedAfio.loadAd(request)
 ```
