@@ -72,8 +72,8 @@ amoad-android-admob-mediation > Modules フォルダ以下のファイルをす�
 
 ### 初期設定
 
-- 初期設定については [Google Mobile Ads SDK for Android](https://developers.google.com/admob/android/quick-start) > 
- Get Started を参考に実装してください。  
+- 初期設定については [Google Mobile Ads SDK for Android > 
+ Get Started](https://developers.google.com/admob/android/quick-start) を参考に実装してください。  
 
 - アプリIDの指定
 
@@ -110,8 +110,11 @@ val request = AdRequest.Builder()
 
 ### バナー広告に関して
 
+- [Google Mobile Ads SDK for Android > Banner Ads](https://developers.google.com/admob/android/banner) を参考に実装してください。  
+
 #### ローテーションについて
-- AMoAd 管理画面の枠の設定で、「自動更新間隔(秒)」を 0 に設定してください。（AdMob管理画面 > 広告ユニット > 詳細設定 > 自動更新で設定した値でのローテーション間隔となります。）
+- AMoAd 管理画面の枠の設定で、「自動更新間隔(秒)」を 0 に設定してください。  
+（AdMob管理画面 > 広告ユニット > 詳細設定 > 自動更新で設定した値でのローテーション間隔となります。）
 
 ### インターステイシャル広告に関して
 
