@@ -93,6 +93,18 @@ MainActivity > onCreate等で、AdMob管理画面で登録したアプリIDを�
 MobileAds.initialize(this, "AppId")
 ```
 
+- テスト時のdeviceIDの指定
+
+テスト時の実機debugに関しては、各device毎のIDを指定する必要があります。  
+
+```
+[kotlin]
+
+val request = AdRequest.Builder()
+.addTestDevice("deviceID")
+.build()
+```
+
 ### バナー広告に関して
 
 #### ローテーションについて
