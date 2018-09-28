@@ -72,6 +72,8 @@ amoad-android-admob-mediation > Modules フォルダ以下のファイルをす�
 
 ### 初期設定
 
+- 初期設定については [Google Mobile Ads SDK for Android](https://developers.google.com/admob/android/quick-start) Get Started を参考に実装してください。  
+
 - アプリIDの指定
 
 AndroidManifest.xmlにおいて、AdMob管理画面で登録したアプリIDを指定します。
