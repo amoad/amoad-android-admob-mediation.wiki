@@ -34,16 +34,16 @@
 - 広告ユニット > 広告ユニットを追加から、作成した広告ユニットを追加してください。
 - 広告のソース > カスタムイベントを追加から、カスタムイベントを追加してください。  
 （eCPMの指定によって、配信比率が変わります。数値が高いほど広告が出やすくなります）  
+
 ### 広告ユニットを設定
-- Class Nameに、packageName.CustomEventClass名を指定します。  
-（例えば、バナーの場合、packageName.AMoAdAdMobAdapterBannerとなります。）  
-- Parameterに、AMoAd管理画面で発行される広告枠のsidを指定してください。
 
 | Class Name        | Parameter |
 | ------------- |:-------------:|
 | packageName.CustomEventClass     | AMoAd広告枠sid |
 
+- Class Nameに、packageName.CustomEventClass名を指定します。  
+- Parameterに、AMoAd管理画面で発行される広告枠のsidを指定してください。
 
-- 詳しくは [Google Mobile Ads SDK for Android](https://developers.google.com/admob/android/custom-events)を参考にしてください。  
+詳しくは [Google Mobile Ads SDK for Android](https://developers.google.com/admob/android/custom-events)を参考にしてください。  
 
 AdMob管理画面における変更の反映は、多少時間を有する場合があります。
