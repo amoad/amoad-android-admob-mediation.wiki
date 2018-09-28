@@ -28,7 +28,7 @@ Android 4.1 ( API Level 16 ) 以降
 
 ### STEP2: Google-Mobile-Ads-SDKの導入
 
-- [Google-Mobile-Ads-SDK チュートリアル > Get Started](https://developers.google.com/admob/android/quick-start) を参考に Google-Mobile-Ads-SDK を導入してください。
+- [Google Mobile Ads SDK チュートリアル > Get Started](https://developers.google.com/admob/android/quick-start) を参考に Google Mobile Ads SDK を導入してください。
 
 ### STEP3: AMoAdAdMobAdapterの導入
 
@@ -46,15 +46,23 @@ amoad-android-admob-mediation > Modules フォルダ以下のファイルをす�
 
 ## 実装ガイド
 
-- 実装については、amoad-android-admob-mediation内の、AMoAdAdMobDemoを参考にしてください。
+#### メディエーションの基本仕様について
 
-- Modulesの各CustomEventClassファイルは、ご要望に応じて編集可能となっております。
+1. Activityにおいて Google Mobile Ads SDK を利用して広告枠を作成する。  
+2. 作成した広告枠をload -> CustomEventClass がcallされる。  
+3. CustomEventClassにおいて AMoAd SDK を利用してAMoAd広告枠が作成される。  
+上記のような流れになっております。  
 
-- AMoAd広告に対する各Propertyの割り当てなど、自由にカスタマイズして使用する事が可能となっております。
+- 詳しくは、下記リンク先の、Google Mobile Ads SDK チュートリアル、amoad-android-sdk概要・実装ガイドをご参考にしてください。
 
-- 詳しくは下記のリンク先の、amoad-android-sdk概要・実装ガイドをご参考にしてください。
+- [Google Mobile Ads SDK for Android](https://developers.google.com/admob/android/quick-start)
 
 - [AMoAd SDK for Android Wiki](https://github.com/amoad/amoad-android-sdk/wiki)
+
+- 実装に関しましては、amoad-android-admob-mediation内の、AMoAdMoPubDemoを参考に実装してください。
+
+- Modulesの各CustomEventClassファイルは、ご要望に応じて編集可能となっております。  
+広告枠に対するプロパティの割り当てなど、必要に応じて編集し使用してください。
 
 ### CustomEventClass一覧
 
