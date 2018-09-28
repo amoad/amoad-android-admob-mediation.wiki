@@ -77,7 +77,7 @@ amoad-android-admob-mediation > Modules フォルダ以下のファイルをす�
 AndroidManifest.xmlにおいて、AdMob管理画面で登録したアプリIDを指定します。
 
 ```
-[xml]
+[AndroidManifest.xml]
 
 <!-- Sample AdMob App ID: ca-app-pub-3940256099942544~3347511713 -->
 <meta-data
@@ -90,19 +90,7 @@ MainActivity > onCreate等で、AdMob管理画面で登録したアプリIDを�
 ```
 [kotlin]
 
-MobileAds.initialize(this, "appId")
-```
-
-- adUnitIDの指定
-
-adUnitIDには、AdMob管理画面で登録した広告ユニットIDを指定してください。
-
-```
-[kotlin]
-
-var adUnitID = "管理画面から取得したAdUnitIDを指定してください。"
-var interstitial = InterstitialAd(this)
-interstitial.adUnitId = adUnitID
+MobileAds.initialize(this, "AppId")
 ```
 
 ### バナー広告に関して
