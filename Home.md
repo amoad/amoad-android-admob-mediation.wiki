@@ -56,7 +56,7 @@ amoad-android-admob-mediation > Modules フォルダ以下のファイルをす�
 - 詳しくは [Google Mobile Ads SDK for Android](https://developers.google.com/admob/android/custom-events) ・
  [AMoAd SDK for Android Wiki](https://github.com/amoad/amoad-android-sdk/wiki) を参考にしてください。
 
-- 実装に関しては、amoad-android-admob-mediation > AMoAdAdMobDemoを参考に実装してください。
+- また amoad-android-admob-mediation > AMoAdAdMobDemoを参考に実装してください。
 
 - Modulesの各CustomEventClassファイルは、ご要望に応じて編集可能となっております。  
 広告枠に対するプロパティの割り当てなど、必要に応じて編集し使用してください。
@@ -82,7 +82,6 @@ AndroidManifest.xmlにおいて、AdMob管理画面で登録したアプリIDを
 ```
 [AndroidManifest.xml]
 
-<!-- Sample AdMob App ID: ca-app-pub-3940256099942544~3347511713 -->
 <meta-data
     android:name="com.google.android.gms.ads.APPLICATION_ID"
     android:value="REPLACE_WITH_YOUR_ADMOB_APP_ID"/>
@@ -155,3 +154,5 @@ val request = AdRequest.Builder().addCustomEventExtrasBundle(AMoAdAdMobAdapterIn
 ### インターステイシャルAfio広告に関して
 
 - [Google Mobile Ads SDK for Android > Interstitial Ads](https://developers.google.com/admob/android/interstitial) を参考に実装してください。  
+
+- 実装に関しては、amoad-android-admob-mediation > AMoAdAdMobDemoを参考に実装してください。
