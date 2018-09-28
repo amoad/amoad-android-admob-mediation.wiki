@@ -24,15 +24,26 @@
 | インフィード AfiO広告 | バナー |
 | インタースティシャル AfiO広告 | インタースティシャル |
 
-・ 広告ユニット作成後、表示される広告ユニットIDを控えてください。（メディエーション実装時に、adUnitIdとして利用します。）
+広告ユニット作成後、表示される広告ユニットIDを控えてください。  
+（メディエーション実装時に、adUnitIdとして利用します。）
 
 ## STEP3 メディエーションの登録
 
-- メディエーション > メディエーショングループを作成から、メディエーショングループを作成してください。（フォーマットには、該当する広告ユニットのフォーマットと同じものを指定してください。）
+- メディエーション > メディエーショングループを作成から、メディエーショングループを作成してください。
+- フォーマットには、該当する広告ユニットのフォーマットと同じものを指定してください。
 - 広告ユニット > 広告ユニットを追加から、作成した広告ユニットを追加してください。
-- 広告のソース > カスタムイベントを追加から、カスタムイベントを追加してください。（eCPMの指定によって、配信比率が変わります。数値が高いほど広告が出やすくなります）
-- 広告ユニットを設定 > Class Nameに、packageName.CustomEventClass名を指定します。（例えば、バナーの場合、packageName.AMoAdAdMobAdapterBannerとなります。）
-- 詳しくは [Google Mobile Ads SDK for Android](https://developers.google.com/admob/android/custom-events)を参考にしてください。
-- 広告ユニットを設定 > Parameterに、AMoAd管理画面で発行される広告枠のsidを指定してください。
+- 広告のソース > カスタムイベントを追加から、カスタムイベントを追加してください。  
+（eCPMの指定によって、配信比率が変わります。数値が高いほど広告が出やすくなります）  
+### 広告ユニットを設定
+- Class Nameに、packageName.CustomEventClass名を指定します。  
+（例えば、バナーの場合、packageName.AMoAdAdMobAdapterBannerとなります。）  
+- Parameterに、AMoAd管理画面で発行される広告枠のsidを指定してください。
 
-・ AdMob管理画面における変更の反映は、多少時間を有する場合があります。
+| Class Name        | Parameter |
+| ------------- |:-------------:|
+| packageName.CustomEventClass     | AMoAd広告枠sid |
+
+
+- 詳しくは [Google Mobile Ads SDK for Android](https://developers.google.com/admob/android/custom-events)を参考にしてください。  
+
+AdMob管理画面における変更の反映は、多少時間を有する場合があります。
