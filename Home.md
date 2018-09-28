@@ -151,3 +151,7 @@ extras.putInt(AMoAdAdMobAdapterInfeedAfio.extrasKey, R.layout.item_afio)
 // request時 addCustomEventExtrasBundleに作成したBundleを引数で渡す
 val request = AdRequest.Builder().addCustomEventExtrasBundle(AMoAdAdMobAdapterInfeedAfio::class.java, extras).build()
 ```
+
+### インターステイシャルAfio広告に関して
+
+- [Google Mobile Ads SDK for Android > Interstitial Ads](https://developers.google.com/admob/android/interstitial) を参考に実装してください。  
