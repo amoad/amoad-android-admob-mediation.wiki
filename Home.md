@@ -2,7 +2,7 @@
 <img width="172" height="61" src="https://www.amoad.com/images/logo.png">
 </div>
 
-# AMoAd MoPub Mediation for Android
+# AMoAd AdMob Mediation for Android
 
 ## 対応バージョン
 Android 4.1 ( API Level 16 ) 以降
