@@ -7,7 +7,7 @@
 ## 対応バージョン
 Android 4.1 ( API Level 16 ) 以降
 
-## 対応広告一覧
+## 対応広告種類一覧
 | 広告種類        | 対応可否 |
 | ------------- |:-------------:|
 | インライン広告      | ○ |
@@ -24,9 +24,7 @@ Android 4.1 ( API Level 16 ) 以降
 
 ### STEP1: AMoAd SDKの導入
 
-- 詳しくは下記のリンク先の、amoad-android-sdk 導入ガイドをご参考にしてください。
-
-- [AMoAd SDK導入ガイド](https://github.com/amoad/amoad-android-sdk/wiki/SDK-%E5%B0%8E%E5%85%A5%E3%82%AC%E3%82%A4%E3%83%89)
+- [AMoAd SDK導入ガイド](https://github.com/amoad/amoad-android-sdk/wiki/SDK-%E5%B0%8E%E5%85%A5%E3%82%AC%E3%82%A4%E3%83%89) を参考に amoad-android-sdk を導入してください。
 
 ### STEP2: Google-Mobile-Ads-SDKの導入
 
