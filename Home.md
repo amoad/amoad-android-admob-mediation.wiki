@@ -46,7 +46,7 @@ amoad-android-admob-mediation > Modules フォルダ以下のファイルをす�
 
 ## 実装ガイド
 
-#### メディエーションの基本仕様について
+### メディエーションの基本仕様について
 
 1. Activityにおいて Google Mobile Ads SDK を利用して広告枠を作成する。  
 2. 作成した広告枠をload -> CustomEventClass がcallされる。  
@@ -56,7 +56,7 @@ amoad-android-admob-mediation > Modules フォルダ以下のファイルをす�
 - 詳しくは [Google Mobile Ads SDK for Android](https://developers.google.com/admob/android/custom-events) ・
  [AMoAd SDK for Android Wiki](https://github.com/amoad/amoad-android-sdk/wiki) を参考にしてください。
 
-- 実装に関しましては、amoad-android-admob-mediation内の、AMoAdMoPubDemoを参考に実装してください。
+- 実装に関しては、amoad-android-admob-mediation > AMoAdAdMobDemoを参考に実装してください。
 
 - Modulesの各CustomEventClassファイルは、ご要望に応じて編集可能となっております。  
 広告枠に対するプロパティの割り当てなど、必要に応じて編集し使用してください。
