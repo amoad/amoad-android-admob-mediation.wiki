@@ -4,10 +4,11 @@
 
 # AMoAd AdMob Mediation for Android
 
-## 対応バージョン
-Android 4.1 ( API Level 16 ) 以降
+AdMob Mediation向けのアダプターの一般公開は終了いたしました。
 
 ## 対応広告種類一覧
+AdMobMediationでAoAdSDKを使用する場合、以下の広告の配信が可能です。
+プリロール広告に関してはAPIによる接続が必要となりますので、サポート窓口までご連絡ください。
 | 広告種類        | 対応可否 |
 | ------------- |:-------------:|
 | インライン広告      | ○ |
@@ -30,10 +31,9 @@ Android 4.1 ( API Level 16 ) 以降
 
 - [Google Mobile Ads SDK > Get Started](https://developers.google.com/admob/android/quick-start) を参考に Google Mobile Ads SDK を導入してください。
 
-### STEP3: AMoAdAdMobAdapterの導入
+### STEP3: AMoAdAdMobAdapterの作成
 
-- app/src/source/java/以下に、com.google.ads.mediationのpackageを作成し  
-amoad-android-admob-mediation > Modules フォルダ以下のファイルをすべて導入してください。
+- AdMobMediation向けにAMoAdSDKのアダプターを実装してください。
 
 ### STEP4: AdMob管理画面での各種設定
 
@@ -55,20 +55,6 @@ amoad-android-admob-mediation > Modules フォルダ以下のファイルをす�
 
 - 詳しくは [Google Mobile Ads SDK for Android](https://developers.google.com/admob/android/custom-events) ・
  [AMoAd SDK for Android Wiki](https://github.com/amoad/amoad-android-sdk/wiki) を参考にしてください。
-
-- また amoad-android-admob-mediation > AMoAdAdMobDemoを参考に実装してください。
-
-- Modulesの各CustomEventClassファイルは、ご要望に応じて編集可能となっております。  
-広告枠に対するプロパティの割り当てなど、必要に応じて編集し使用してください。
-
-### CustomEventClass一覧
-
-| 広告種類        | Class名 |
-| ------------- |:-------------:|
-| インライン広告      | AMoAdAdMobAdapterBanner|
-| インターステイシャル広告 | AMoAdAdMobAdapterInterstitial |
-| インフィード AfiO広告 | AMoAdAdMobAdapterInfeedAfio |
-| インタースティシャル AfiO広告 | AMoAdAdMobAdapterInterstitialAfio |
 
 ### 初期設定
 
@@ -118,7 +104,9 @@ val request = AdRequest.Builder()
 
 - [Google Mobile Ads SDK for Android > Interstitial Ads](https://developers.google.com/admob/android/interstitial) を参考に実装してください。  
 
-- 画面回転に対応しているアプリの場合、InterstitialActivity > onDestroy() に下記のコードを追加してください。
+- 画面回転に対応しているアプリの場合、InterstitialActivity > onDestroy() にてAMoAdインタースティシャル広告を閉じる処理を記述してください
+
+**実装例**
 
 ```
 [kotlin]
@@ -136,23 +124,8 @@ override fun onDestroy() {
 - [Google Mobile Ads SDK for Android > Banner Ads](https://developers.google.com/admob/android/banner) を参考に実装してください。  
 
 - AdView、CustomEventBannerを利用した、バナー広告としての配信となります。
-- AdMob管理画面 > 広告ユニット > 詳細設定 > 自動更新で設定した値でのローテーション間隔となります。
-- Activityから、xmlファイルのリソースIDを AMoAdAdMobAdapterInfeedAfio Class に渡す仕様となっています。  
-
-```
-[例: kotlin]
-
-val extras = Bundle()
-
-// keyにはAMoAdAdMobAdapterInfeedAfio.extrasKeyを指定してください。
-extras.putInt(AMoAdAdMobAdapterInfeedAfio.extrasKey, R.layout.item_afio)
-
-// request時 addCustomEventExtrasBundleに作成したBundleを引数で渡す
-val request = AdRequest.Builder().addCustomEventExtrasBundle(AMoAdAdMobAdapterInfeedAfio::class.java, extras).build()
-```
+- AdMob管理画面 > 広告ユニット > 詳細設定 > 自動更新で設定した値でのローテーション間隔となります。  
 
 ### インターステイシャルAfio広告に関して
 
 - [Google Mobile Ads SDK for Android > Interstitial Ads](https://developers.google.com/admob/android/interstitial) を参考に実装してください。  
-
-- 実装に関しては、amoad-android-admob-mediation > AMoAdAdMobDemoを参考に実装してください。

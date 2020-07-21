@@ -44,15 +44,5 @@
 - Class Nameに、packageName.CustomEventClass名を指定します。  
 - Parameterに、AMoAd管理画面で発行される広告枠のsidを指定してください。
 
-### CustomEventClass一覧
-
-| 広告種類        | Class名 |
-| ------------- |:-------------:|
-| インライン広告      | AMoAdAdMobAdapterBanner|
-| インターステイシャル広告 | AMoAdAdMobAdapterInterstitial |
-| インフィード AfiO広告 | AMoAdAdMobAdapterInfeedAfio |
-| インタースティシャル AfiO広告 | AMoAdAdMobAdapterInterstitialAfio |
-
-AdMob管理画面における変更の反映は、多少時間を有する場合があります。  
 
 その他、詳しくは [Google Mobile Ads SDK for Android](https://developers.google.com/admob/android/custom-events)を参考にしてください。  
